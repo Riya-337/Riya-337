@@ -1,3 +1,19 @@
+# Hi, I'm Riya 👋
+
+I build applied machine learning and systems projects for **healthcare and industrial settings**, and I like measuring results on real data, including where the model fails.
+
+## Selected projects
+
+| Project | What it does |
+|---|---|
+| [**EdgeSense-ML**](https://github.com/Riya-337/EdgeSense-ML) · [live demo](https://edgesense-dashboard.onrender.com) | Pump-fault detection from vibration and motor-current signals, tested on 6 real public datasets (ROC AUC 0.57 on simulated-only training vs 0.87 on real data) |
+| [**SentiHealth**](https://github.com/Riya-337/SentiHealth) | Intrusion detection and response for hospital EHR systems: calibrated ML risk scoring, MFA-approved responses, tamper-evident audit log |
+| [**LeakGate**](https://github.com/Riya-337/LeakGate) | Can small local LLMs detect data leakage in ML notebooks? A controlled study, benchmark and dashboard |
+| [**HealMesh**](https://github.com/Riya-337/HealMesh_Kuber) · [live demo](https://heal-mesh-kuber.vercel.app) | Kubernetes failure detection with LLM root-cause diagnosis and human-approved remediation |
+| [**Erasure Engine**](https://github.com/Riya-337/erasure-engine) · [live demo](https://erasure-engine.onrender.com) | Verifiable right-to-erasure across PostgreSQL, MongoDB and a vector index, with a tamper-evident certificate |
+
+---
+
 # 💫 About Me:
 ## 🛠️ Skills<br><br>**Programming Languages:** C, C++, Python, HTML/CSS, JavaScript<br><br>**Libraries & Frameworks:** NumPy, Pandas, Matplotlib, OpenCV, Streamlit, scikit-learn, Django, REST APIs, XGBoost, LightGBM, CatBoost<br><br>**Tools & Platforms:** Git, GitHub, Jupyter Notebook, VS Code, PyArrow, MySQL<br><br>**Core CS:** OOP Concepts, Data Structures & Algorithms (DSA), Computer Networks, DataBase Management System(DBMS)<br><br>**AI, ML & Process Mining:** Prompt Engineering, LLM Integration, Supervised & Unsupervised Learning, Feature Engineering, Neural Networks, Hyperparameter Tuning, Process Mining
 
